@@ -20,4 +20,4 @@
      printf("factorial of %d is %11d\n",num,result); 	
  }
  return 0;
- }
+ 
